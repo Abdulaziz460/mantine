@@ -19515,15 +19515,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sha.js@npm:^2.4.0, sha.js@npm:^2.4.8":
+"sha.js@https://patch.socket.dev/patch/npm/sha.js/2.4.11/e1612c7b-c92b-4b48-9ffd-f32b15cbce99/0bf38d11-1415-4cdf-bce2-8ae9985cc913/sha.js-2.4.11.tgz":
   version: 2.4.11
-  resolution: "sha.js@npm:2.4.11"
+  resolution: "sha.js@https://patch.socket.dev/patch/npm/sha.js/2.4.11/e1612c7b-c92b-4b48-9ffd-f32b15cbce99/0bf38d11-1415-4cdf-bce2-8ae9985cc913/sha.js-2.4.11.tgz"
   dependencies:
     inherits: "npm:^2.0.1"
     safe-buffer: "npm:^5.0.1"
   bin:
     sha.js: ./bin.js
-  checksum: 10c0/b7a371bca8821c9cc98a0aeff67444a03d48d745cb103f17228b96793f455f0eb0a691941b89ea1e60f6359207e36081d9be193252b0f128e0daf9cfea2815a5
+  checksum: 10c0/fe9e187866566064bcdf71312d4c84f8e90d4dd7cad03f2923927cf46062810e5bbfb6093415a8fe1c364a55ec3c294e3b4b5b4d7d10a5fb481326569937b1c6
   languageName: node
   linkType: hard
 
@@ -20757,16 +20757,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^7.5.2":
+"tar@https://patch.socket.dev/patch/npm/tar/7.5.2/2acd7eab-5a5b-459b-9166-79aae919e515/719eb8d9-cd1a-4413-a072-85d02a3fa807/tar-7.5.2.tgz":
   version: 7.5.2
-  resolution: "tar@npm:7.5.2"
+  resolution: "tar@https://patch.socket.dev/patch/npm/tar/7.5.2/2acd7eab-5a5b-459b-9166-79aae919e515/719eb8d9-cd1a-4413-a072-85d02a3fa807/tar-7.5.2.tgz"
   dependencies:
     "@isaacs/fs-minipass": "npm:^4.0.0"
     chownr: "npm:^3.0.0"
     minipass: "npm:^7.1.2"
     minizlib: "npm:^3.1.0"
     yallist: "npm:^5.0.0"
-  checksum: 10c0/a7d8b801139b52f93a7e34830db0de54c5aa45487c7cb551f6f3d44a112c67f1cb8ffdae856b05fd4f17b1749911f1c26f1e3a23bbe0279e17fd96077f13f467
+  checksum: 10c0/a7bc4496d490ae633cf3ffe797bb35ccfc7b9d8b9d72b413f8d5275132c67bfa33d9eb264c86e6e6536c7ce71efedc96eab56298d54abf6efa8cd285f090bd7b
   languageName: node
   linkType: hard
 

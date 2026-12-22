@@ -228,6 +228,9 @@
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "prosemirror-model": "1.18.1",
-    "react-is": "^19.0.0"
+    "react-is": "^19.0.0",
+    "sha.js@npm:^2.4.0": "https://patch.socket.dev/patch/npm/sha.js/2.4.11/e1612c7b-c92b-4b48-9ffd-f32b15cbce99/0bf38d11-1415-4cdf-bce2-8ae9985cc913/sha.js-2.4.11.tgz",
+    "sha.js@npm:^2.4.8": "https://patch.socket.dev/patch/npm/sha.js/2.4.11/e1612c7b-c92b-4b48-9ffd-f32b15cbce99/0bf38d11-1415-4cdf-bce2-8ae9985cc913/sha.js-2.4.11.tgz",
+    "tar@npm:^7.5.2": "https://patch.socket.dev/patch/npm/tar/7.5.2/2acd7eab-5a5b-459b-9166-79aae919e515/719eb8d9-cd1a-4413-a072-85d02a3fa807/tar-7.5.2.tgz"
   }
 }
